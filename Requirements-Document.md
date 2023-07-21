@@ -61,6 +61,31 @@ Commenting and interactive features
 Using NextJS with SSR (Server Side Rendering) structure
 
 # 7. Project Index Structure
-Determine a suitable directory structure for the project. In general, main folders (e.g. controllers, models, services, routes, etc.) will be created and appropriate files will be placed.
+Determine a suitable directory structure for the project. 
+
+Sample file directory structure:
+
+.
+├── cmd
+│   └── main.go
+└── internal
+    ├── auth
+    │   └── jwt.go
+    └── db
+        ├── models.go
+        └── db.go
+    └── service
+        └── identity.go
+└── config
+    └── app.yaml
+└── docs
+    └── README.md
+└── test
+    ├── integration
+    │   └── auth_test.go
+    └── unit
+        └── db_test.go
+└── vendor
+
 
 
