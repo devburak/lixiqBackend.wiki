@@ -65,27 +65,38 @@ Determine a suitable directory structure for the project.
 
 Sample file directory structure:
 
+
 .
 ├── cmd
-│   └── main.go
+ ------└── main.go
 └── internal
-    ├── auth
-    │   └── jwt.go
-    └── db
-        ├── models.go
-        └── db.go
-    └── service
-        └── identity.go
-└── config
-    └── app.yaml
-└── docs
-    └── README.md
-└── test
-    ├── integration
-    │   └── auth_test.go
-    └── unit
-        └── db_test.go
-└── vendor
+ ------ └── auth
+ -----------└── jwt.go
+------   └── db
+-----------└── models.go
+-----------└── db.go
+------└── service
+-----------└── identity.go
+------└── config
+----------└── app.yaml
+------└── docs
+------└── test
+----------├── integration
+----------└── unit
+------└── vendor
+....
 
 
+The . (dot) directory is the root directory of the project.
 
+The cmd directory contains the main command file, main.go. This file is responsible for starting the application.
+
+The internal directory contains the internal components of the application. These components are not intended to be accessed by users.
+
+The config directory contains the configuration files for the application. These files specify the application's settings, such as the database connection string.
+
+The docs directory contains the documentation for the application. This documentation includes the application's README file, as well as any other documentation that is relevant to the application.
+
+The test directory contains the test files for the application. These files are used to test the application's functionality.
+
+The vendor directory contains the third-party libraries that are used by the application. These libraries are not included in the application's source code, but they are required for the application to run.
