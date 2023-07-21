@@ -68,22 +68,39 @@ Sample file directory structure:
 
 .
 ├── cmd
- ------└── main.go
+
+------└── main.go
+
 └── internal
+
  ------ └── auth
+
  -----------└── jwt.go
+
 ------   └── db
+
 -----------└── models.go
+
 -----------└── db.go
+
 ------└── service
+
 -----------└── identity.go
+
 ------└── config
+
 ----------└── app.yaml
+
 ------└── docs
+
 ------└── test
+
 ----------├── integration
+
 ----------└── unit
+
 ------└── vendor
+
 ....
 
 
